@@ -1,34 +1,35 @@
-# Arun Prakash - Personal Portfolio
+# Arun M P - Personal Portfolio
 
-A sleek, responsive, and interactive personal portfolio showcasing my journey, projects, and skills as an AI/ML and Data Science enthusiast. Designed to highlight technical proficiencies and continuous learning in intelligent systems and software development.
+Portfolio of Arun M P, an AI/ML graduate from Kozhikode, India. It covers internships, projects with live demos, a conference paper, certifications, skills and education.
 
 [View Portfolio Live](https://aruunprakash.netlify.app)
 
-## Overview
-
-This repository contains the source code for my personal portfolio. It is built from the ground up using modern web standards to ensure a clean, performant, and engaging user experience. The design features dynamic animations, a premium aesthetic, and intuitive navigation.
-
 ## Key Features
 
-- **Responsive Design**: Adapts seamlessly to desktop, tablet, and mobile devices.
-- **Dynamic Animations**: Incorporates advanced CSS and JavaScript animations, including hero grid drifts, scrolling marquees, section title reveals, and 3D tilt effects for project cards.
-- **Project Showcase**: A dedicated section to display AI/ML, Data Science, and development projects.
-- **Skills & Statistics**: Visual representation of technical proficiencies and key milestones.
-- **Interactive UI Elements**: Features like a vertical dot navigator, dynamic contact CTA, and live local time integration to enhance user engagement.
-- **Accessibility & Performance**: Developed keeping reduced-motion preferences and optimal performance in mind.
+- **Ask my resume**: A small in-browser search. It ranks passages from the page by TF-IDF cosine similarity, quotes the best matches with their scores, and links to the source. No API or language model is involved.
+- **Projects**: Screenshots, live demos and code for KnowlyAI, SportVision AI and AuraPredict, plus a list of smaller repositories.
+- **Responsive**: Works from 320px phones to wide desktops.
+- **Accessible**: Keyboard navigation, visible focus, reduced-motion support, and readable content without JavaScript.
+- **Shareable**: Social preview image, structured data and a print stylesheet.
 
 ## Technology Stack
 
-- **HTML5**: Semantic structure and content.
-- **CSS3**: Vanilla CSS tailored for custom styling, fluid typography, and complex keyframe animations (no external bloated frameworks).
-- **JavaScript (ES6+)**: Core logic for scroll interactions, intersection observers, and interactive UI components.
-- **Git & GitHub Pages**: Version control and seamless continuous deployment.
+Plain HTML, CSS and JavaScript, with no framework and no build step. Hosted on Netlify.
 
 ## Project Structure
 
-- `index.html`: The main structural entry point of the website.
-- `style.css`: Contains all custom properties, design tokens, responsive queries, and animations.
-- `script.js`: Manages interactivity, scroll observers, dynamic counters, and DOM manipulations.
+- `index.html`: All page content.
+- `style.css`: Design tokens, layout, motion, responsive and print styles.
+- `script.js`: Resume search, scroll effects, clock and email button.
+- `assets/`: Resume PDF, portrait, project screenshots, favicon and social preview image. The public resume leaves out the phone number, so remove it again when you replace the file.
+
+## Updating the Content
+
+Edit the text in `index.html`. The resume search reads every element with a `data-chunk` attribute, so its answers follow the page:
+
+- `data-chunk`: The source name shown with a result.
+- `data-terms`: Extra words visitors might search for that the text doesn't use.
+- `data-snippet`: The child element to quote, when the whole element would be too long.
 
 ## Local Setup
 

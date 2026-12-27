@@ -4,474 +4,446 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arun M P | Data Science Portfolio</title>
-    <meta name="description" content="Portfolio of Arun M P, a Data Science and AI/ML fresher showcasing analytics projects, internships, and research publications.">
+    <title>Arun M P | AI/ML and Data Science Portfolio</title>
+    <meta name="description" content="Arun M P is an AI/ML graduate from Kozhikode, India. See his RAG document Q&amp;A system, image classifier and price prediction app, all with live demos.">
     <meta name="author" content="Arun M P">
     <meta name="theme-color" content="#0020f5">
     <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://aruunprakash.netlify.app/">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-    <!-- Open Graph / social preview -->
+    <!-- Social preview (image URLs must be absolute) -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Arun M P | Data Science Portfolio">
-    <meta property="og:description" content="Data Science & AI/ML fresher — analytics projects, internships, and research publications.">
+    <meta property="og:url" content="https://aruunprakash.netlify.app/">
+    <meta property="og:title" content="Arun M P | AI/ML and Data Science Portfolio">
+    <meta property="og:description" content="AI/ML graduate. RAG document Q&amp;A, image classification and price prediction, all with live demos.">
+    <meta property="og:image" content="https://aruunprakash.netlify.app/assets/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Arun M P, AI and machine learning graduate">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Fonts: preconnect + direct stylesheet (faster than a CSS @import, which
-         forces the browser to download style.css before it even discovers the fonts) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Arun M P",
+        "url": "https://aruunprakash.netlify.app/",
+        "image": "https://aruunprakash.netlify.app/assets/profile.jpg",
+        "email": "mailto:aruunmp@gmail.com",
+        "jobTitle": "AI/ML Graduate",
+        "address": { "@type": "PostalAddress", "addressLocality": "Kozhikode", "addressRegion": "Kerala", "addressCountry": "IN" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Srinivas University Institute of Engineering and Technology" },
+        "knowsAbout": ["Machine Learning", "Data Science", "Retrieval-Augmented Generation", "Python", "SQL"],
+        "sameAs": ["https://www.linkedin.com/in/aruunprakash", "https://github.com/Aruunprakash"]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Scroll progress indicator -->
+    <a class="skip-link" href="#profile">Skip to content</a>
     <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="custom-cursor" aria-hidden="true"></div>
 
-    <!-- Custom Cursor -->
-    <div class="custom-cursor"></div>
+    <header class="site-header" id="site-header">
+        <a href="#cover" class="site-logo">ARUN M P</a>
+        <a href="#toc" class="site-index-link">Index</a>
+    </header>
 
-    <!-- Vertical section dot navigator -->
-    <nav class="dot-nav" id="dot-nav" aria-label="Section navigation">
-        <a href="#cover" class="dot" data-label="Cover" aria-label="Go to Cover"></a>
-        <a href="#toc" class="dot" data-label="Index" aria-label="Go to Index"></a>
-        <a href="#profile" class="dot" data-label="Profile" aria-label="Go to Profile"></a>
-        <a href="#experience" class="dot" data-label="Experience" aria-label="Go to Experience"></a>
-        <a href="#projects" class="dot" data-label="Projects" aria-label="Go to Projects"></a>
-        <a href="#achievements" class="dot" data-label="Research" aria-label="Go to Research"></a>
-        <a href="#education" class="dot" data-label="Tech Stack" aria-label="Go to Tech Stack"></a>
-        <a href="#contact" class="dot" data-label="Contact" aria-label="Go to Contact"></a>
+    <nav class="dot-nav" id="dot-nav" aria-label="Sections">
+        <a href="#cover" class="dot" data-label="Cover" aria-label="Cover"></a>
+        <a href="#toc" class="dot" data-label="Ask / Index" aria-label="Ask and index"></a>
+        <a href="#profile" class="dot" data-label="Profile" aria-label="Profile"></a>
+        <a href="#experience" class="dot" data-label="Experience" aria-label="Experience"></a>
+        <a href="#projects" class="dot" data-label="Projects" aria-label="Projects"></a>
+        <a href="#achievements" class="dot" data-label="Research" aria-label="Research and certifications"></a>
+        <a href="#education" class="dot" data-label="Skills" aria-label="Skills and education"></a>
+        <a href="#contact" class="dot" data-label="Contact" aria-label="Contact"></a>
     </nav>
 
-    <!-- Floating logo (nav bar removed) -->
-    <nav class="sticky-nav" id="main-nav">
-        <div class="nav-container">
-            <a href="#cover" class="nav-logo" data-text="ARUN M P">ARUN M P</a>
-        </div>
-    </nav>
-
-    <!-- Slide 1: Cover Section -->
-    <section class="section hero" id="cover">
-        <div class="hero-center">
+    <main>
+        <!-- Cover -->
+        <section class="section hero" id="cover">
             <div class="logo-box hero-load-item">
-                <div class="tilted-badge hero-load-item">DATA SCIENCE</div>
-                <h1 class="hero-load-item hero-slot">PORTFOLIO</h1>
-                <div class="logo-box-footer">
-                    <span class="hero-load-item hero-role" id="hero-role">AI / ML FRESHER</span>
-                    <div class="footer-symbol hero-load-item"></div>
-                    <span class="hero-load-item">CALICUT, INDIA</span>
+                <div class="tilted-badge hero-load-item">AI / ML GRADUATE</div>
+                <h1 class="hero-load-item hero-slot">ARUN M P</h1>
+                <p class="hero-line hero-load-item">I build machine learning systems and ship them as working web apps.</p>
+                <div class="hero-actions hero-load-item">
+                    <a href="#projects" class="btn btn-solid">See projects</a>
+                    <a href="assets/Arun-M-P-Resume.pdf" class="btn" download>Download resume</a>
+                    <a href="mailto:aruunmp@gmail.com?subject=Let's%20connect" class="btn">Email me</a>
+                </div>
+                <div class="logo-box-footer hero-load-item">
+                    <span>Open to work</span>
+                    <span class="footer-symbol" aria-hidden="true"></span>
+                    <span>Kozhikode, India</span>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Scrolling keyword marquee (decorative) -->
-    <div class="marquee-band" aria-hidden="true">
-        <div class="marquee-track">
-            <span>DATA SCIENCE&nbsp; &#10022; &nbsp;MACHINE LEARNING&nbsp; &#10022; &nbsp;PYTHON&nbsp; &#10022; &nbsp;DEEP LEARNING&nbsp; &#10022; &nbsp;PREDICTIVE MODELING&nbsp; &#10022; &nbsp;AI / ML&nbsp; &#10022; &nbsp;</span>
-            <span>DATA SCIENCE&nbsp; &#10022; &nbsp;MACHINE LEARNING&nbsp; &#10022; &nbsp;PYTHON&nbsp; &#10022; &nbsp;DEEP LEARNING&nbsp; &#10022; &nbsp;PREDICTIVE MODELING&nbsp; &#10022; &nbsp;AI / ML&nbsp; &#10022; &nbsp;</span>
-        </div>
-    </div>
-
-    <!-- Slide 2: Table of Contents -->
-    <section class="section toc" id="toc">
-        <div class="section-content">
-            <span class="section-kicker">Index — What's Inside</span>
-            <h2 class="section-title">TABLE OF <span class="serif-italic">CONTENT</span></h2>
-            <div class="toc-grid">
-                <!-- SVG Diagram Column -->
-                <div class="toc-diagram-container">
-                    <svg class="toc-svg" viewBox="0 0 700 500" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                        <path class="toc-path" d="M 230 80 C 500 80, 650 200, 580 250 C 500 300, 150 280, 180 425" />
-                    </svg>
-
-                    <div class="toc-oval-wrapper oval-work" role="button" tabindex="0" aria-label="Jump to Experience" onclick="document.getElementById('experience').scrollIntoView({behavior: 'smooth'})">
-                        <span>ANALYZE</span>
-                    </div>
-                    <div class="toc-oval-wrapper oval-debt" role="button" tabindex="0" aria-label="Jump to Projects" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
-                        <span>PREDICT</span>
-                    </div>
-                    <div class="toc-oval-wrapper oval-cry" role="button" tabindex="0" aria-label="Jump to Contact" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
-                        <span>REPEAT</span>
-                    </div>
-                </div>
-
-                <!-- TOC Menu Column -->
-                <ul class="toc-menu">
-                    <li class="toc-item">
-                        <a href="#profile" class="toc-link">
-                            <span class="toc-number">01</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Profile</span>
-                                <span class="toc-subtitle">Who I am & Technical overview</span>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="toc-item">
-                        <a href="#experience" class="toc-link">
-                            <span class="toc-number">02</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Experience</span>
-                                <span class="toc-subtitle">WizzyBox & Corizo internships</span>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="toc-item">
-                        <a href="#projects" class="toc-link">
-                            <span class="toc-number">03</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Selected Projects</span>
-                                <span class="toc-subtitle">ML classification & valuation engines</span>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="toc-item">
-                        <a href="#achievements" class="toc-link">
-                            <span class="toc-number">04</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Achievements</span>
-                                <span class="toc-subtitle">Publications & Certifications</span>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="toc-item">
-                        <a href="#education" class="toc-link">
-                            <span class="toc-number">05</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Tech Stack</span>
-                                <span class="toc-subtitle">Languages, libraries & tools</span>
-                            </div>
-                        </a>
-                    </li>
-                    <li class="toc-item">
-                        <a href="#contact" class="toc-link">
-                            <span class="toc-number">06</span>
-                            <div class="toc-label-container">
-                                <span class="toc-title">Get in touch</span>
-                                <span class="toc-subtitle">Let's connect & collaborate</span>
-                            </div>
-                        </a>
-                    </li>
-                </ul>
+        <!-- Decorative keyword marquee -->
+        <div class="marquee-band" aria-hidden="true">
+            <div class="marquee-track">
+                <span>MACHINE LEARNING&nbsp; &#10022; &nbsp;RAG &amp; LLMS&nbsp; &#10022; &nbsp;PYTHON&nbsp; &#10022; &nbsp;DEEP LEARNING&nbsp; &#10022; &nbsp;LANGCHAIN&nbsp; &#10022; &nbsp;FASTAPI&nbsp; &#10022; &nbsp;PREDICTIVE MODELING&nbsp; &#10022; &nbsp;</span>
+                <span>MACHINE LEARNING&nbsp; &#10022; &nbsp;RAG &amp; LLMS&nbsp; &#10022; &nbsp;PYTHON&nbsp; &#10022; &nbsp;DEEP LEARNING&nbsp; &#10022; &nbsp;LANGCHAIN&nbsp; &#10022; &nbsp;FASTAPI&nbsp; &#10022; &nbsp;PREDICTIVE MODELING&nbsp; &#10022; &nbsp;</span>
             </div>
         </div>
-    </section>
 
-    <!-- Slide 3: About / Profile -->
-    <section class="section profile" id="profile">
-        <div class="section-content">
-            <span class="section-kicker">Section 01 — Who I Am</span>
-            <h2 class="section-title">01 / <span class="serif-italic">PROFILE</span></h2>
-            <div class="profile-grid">
-                <!-- Left Frame: Empty Photo Placeholder -->
-                <div class="profile-left">
-                    <div class="profile-contact-header">
-                        <span>E-MAIL: <a href="mailto:aruunmp@gmail.com">aruunmp@gmail.com</a> // LINKEDIN: <a href="https://linkedin.com/in/aruunprakash" target="_blank" rel="noopener noreferrer">Arun M P</a></span>
-                    </div>
-                    <div class="profile-photo-container">
-                        <img src="assets/profile.jpg" alt="Portrait of Arun M P" class="profile-photo-img" width="600" height="600" loading="lazy" decoding="async">
-                    </div>
-                </div>
-
-                <!-- Right Frame: Intro & Bio -->
-                <div class="profile-right">
-                    <div class="hello-badge">
-                        <span>HELLO</span>
-                    </div>
-                    <p class="profile-desc">
-                        My name is <strong>Arun M P</strong>. I am a highly motivated <strong>Data Science fresher</strong> skilled in Python, NumPy, Pandas, Matplotlib, Scikit-Learn , Tensorflow and SQL, with hands-on experience in data analysis, predictive modeling, and AI/ML architectures. I am eager to apply my mathematical foundation and analytical skills to derive deep insights and build impactful, data-driven solutions to solve complex real-world challenges.
-                    </p>
-                    <p class="profile-desc">
-                        My background specializes in developing scalable, high-impact data solutions, utilizing advanced statistical analysis, machine learning basics, and engineering adaptive cognitive systems.
-                    </p>
-
-                    <!-- Animated stat counters (count up when scrolled into view) -->
-                    <div class="profile-stats">
-                        <div class="stat">
-                            <span class="stat-num" data-count="5">5</span>
-                            <span class="stat-label">Projects</span>
+        <!-- Ask + index. The search indexes every [data-chunk] element on this page
+             (see script.js), so editing the page text updates the answers too. -->
+        <section class="section toc" id="toc">
+            <div class="section-content">
+                <h2 class="section-title">ASK OR <span class="serif-italic">BROWSE</span></h2>
+                <div class="toc-grid">
+                    <div class="ask" id="ask" hidden>
+                        <form class="ask-form" id="ask-form">
+                            <label for="ask-input">Ask my resume a question</label>
+                            <div class="ask-row">
+                                <input id="ask-input" type="text" autocomplete="off" maxlength="120" placeholder="Has Arun worked with LangChain?">
+                                <button type="submit" class="btn btn-solid">Ask</button>
+                            </div>
+                        </form>
+                        <div class="ask-suggestions">
+                            <button type="button">Have you built a RAG system?</button>
+                            <button type="button">Where did you intern?</button>
+                            <button type="button">What did you study?</button>
+                            <button type="button">Do you know AWS?</button>
                         </div>
-                        <div class="stat">
-                            <span class="stat-num" data-count="2">2</span>
-                            <span class="stat-label">Internships</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num" data-count="1">1</span>
-                            <span class="stat-label">Publication</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-num" data-count="10" data-suffix="+">10+</span>
-                            <span class="stat-label">Tools &amp; Libraries</span>
-                        </div>
+                        <div class="ask-results" id="ask-results" aria-live="polite"></div>
+                        <p class="ask-note">This ranks passages from this page by TF-IDF cosine similarity, in your browser. It quotes the page and never generates text.</p>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Slide 4: Experience Detail -->
-    <section class="section experience" id="experience">
-        <div class="section-content">
-            <span class="section-kicker">Section 02 — Where I've Worked</span>
-            <h2 class="section-title">02 / <span class="serif-italic">EXPERIENCE</span></h2>
-            <div class="experience-container">
-                <!-- WizzyBox -->
-                <div class="experience-card">
-                    <div class="experience-card-header">
-                        <h3 class="exp-role">AI/ML Intern</h3>
-                        <div class="exp-company">WizzyBox Pvt. Ltd</div>
-                        <div class="exp-meta">
-                            <span>Bangalore, India</span>
-                            <span>Jan '26 — Apr '26</span>
-                        </div>
-                    </div>
-                    <div class="experience-card-body">
-                        <p>Built deep foundations in statistical modeling (mean, variance, standard deviation, z-score, MAD, log-normal distribution).</p>
-                        <p>Applied complex mathematical concepts like logarithms and cosine similarity in multidimensional data analysis.</p>
-                        <p>Learned machine learning basics, supervised learning methodologies, and data preprocessing pipelines.</p>
-                    </div>
-                </div>
-
-                <!-- Corizo -->
-                <div class="experience-card">
-                    <div class="experience-card-header">
-                        <h3 class="exp-role">ML Intern</h3>
-                        <div class="exp-company">Corizo</div>
-                        <div class="exp-meta">
-                            <span>Bangalore (Remote)</span>
-                            <span>Jun '25 — Aug '25</span>
-                        </div>
-                    </div>
-                    <div class="experience-card-body">
-                        <p>Developed a stock price forecasting model using Python, leveraging Scikit-Learn and Pandas.</p>
-                        <p>Benchmarked multiple regression algorithms to optimize and achieve high predictive accuracy across diverse financial datasets.</p>
-                        <p>Gained practical experience in remote collaboration, agile development pipelines, and version control workflows.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Slide 5: Projects Showcase -->
-    <section class="section projects" id="projects">
-        <div class="section-content">
-            <span class="section-kicker">Section 03 — What I've Built</span>
-            <h2 class="section-title">03 / <span class="serif-italic">PROJECTS</span></h2>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-thumb"><div class="project-thumb-art"></div></div>
-                    <span class="project-num">01</span>
-                    <div class="project-header">
-                        <span class="project-date">Jun '26</span>
-                        <h3>SPORTVISION AI</h3>
-                    </div>
-                    <p class="project-desc">An end-to-end machine learning sports-person image classification pipeline featuring automated image preprocessing, structural feature engineering via 2D Wavelet Decompositions, and multi-class inference.</p>
-                    <a href="https://github.com/Aruunprakash/SportVision-Sports-person-image-classifier.git" class="project-link-btn" target="_blank" rel="noopener noreferrer">View Repo ↗</a>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-thumb"><div class="project-thumb-art"></div></div>
-                    <span class="project-num">02</span>
-                    <div class="project-header">
-                        <span class="project-date">Jun '26</span>
-                        <h3>AURAPREDICT</h3>
-                    </div>
-                    <p class="project-desc">A full-stack ML web application built using Python and Flask that analyzes over 13,000 records to deliver real-time property price valuations across 241 Bangalore localities.</p>
-                    <a href="https://github.com/Aruunprakash/AuraPredict-Real-Estate-Price-Prediction-Platform.git" class="project-link-btn" target="_blank" rel="noopener noreferrer">View Repo ↗</a>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-thumb"><div class="project-thumb-art"></div></div>
-                    <span class="project-num">03</span>
-                    <div class="project-header">
-                        <span class="project-date">Jan-Mar '26</span>
-                        <h3>COGNITIVE LEARNING</h3>
-                    </div>
-                    <p class="project-desc">Conceptualizing an AI-powered adaptive learning framework using mastery-based modeling and behavioral analytics to personalize content and optimize learning outcomes.</p>
-                    <a href="https://github.com/Aruunprakash/AI-Powered-Learning.git" class="project-link-btn" target="_blank" rel="noopener noreferrer">View Repo ↗</a>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <div class="project-thumb"><div class="project-thumb-art"></div></div>
-                    <span class="project-num">04</span>
-                    <div class="project-header">
-                        <span class="project-date">May '26</span>
-                        <h3>ENERGY TRACKER</h3>
-                    </div>
-                    <p class="project-desc">A Python-powered simulation and analysis tool for monitoring renewable energy shares across various global regions, developed using NumPy, Pandas, and Matplotlib.</p>
-                    <a href="https://github.com/Aruunprakash/The-Global-Green-Energy-Transition-Tracker.git" class="project-link-btn" target="_blank" rel="noopener noreferrer">View Repo ↗</a>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="project-card">
-                    <div class="project-thumb"><div class="project-thumb-art"></div></div>
-                    <span class="project-num">05</span>
-                    <div class="project-header">
-                        <span class="project-date">Apr '26</span>
-                        <h3>FINANCE TRACKER</h3>
-                    </div>
-                    <p class="project-desc">A secure personal finance tracker implementing defensive coding patterns and custom data structures to maintain financial transaction logs and ensure high data integrity.</p>
-                    <a href="https://github.com/Aruunprakash/personal_finance_tracker.git" class="project-link-btn" target="_blank" rel="noopener noreferrer">View Repo ↗</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Slide 6: Achievements (Publications & Certifications) -->
-    <section class="section achievements" id="achievements">
-        <div class="section-content">
-            <span class="section-kicker">Section 04 — Research &amp; Credentials</span>
-            <h2 class="section-title">04 / <span class="serif-italic">ACHIEVEMENTS</span></h2>
-            <div class="achievements-grid">
-                <!-- Publications -->
-                <div class="publication-box">
-                    <span class="serif-italic" style="color: var(--primary-blue); font-size: 1.2rem; display: block; margin-bottom: 0.8rem;">CONFERENCE PUBLICATION</span>
-                    <h3 class="pub-title">AI-POWERED COGNITIVE ADAPTIVE LEARNING SYSTEM</h3>
-                    <div class="pub-conference">International Conference on Emerging Synergy Science and Technology 2026 (Apr '26)</div>
-                    <p class="pub-desc">
-                        Addressed critical limitations of traditional educational setups by designing an AI-driven adaptive system featuring real-time focus analysis. The model utilizes custom behavioral metrics to enable highly personalized learning paths based on active user performance and attention metrics.
-                    </p>
-                </div>
-
-                <!-- Certifications -->
-                <div class="certifications-container">
-                    <span class="serif-italic" style="color: var(--primary-blue); font-size: 1.2rem; display: block; margin-bottom: 1.5rem;">CERTIFICATIONS</span>
-                    <ul class="certifications-list">
-                        <li class="cert-item">
-                            <h3 class="cert-name">Data Science and Machine Learning</h3>
-                            <span class="cert-issuer">YBI Foundation</span>
+                    <ul class="toc-menu">
+                        <li class="toc-item">
+                            <a href="#profile" class="toc-link">
+                                <span class="toc-number">01</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Profile</span>
+                                    <span class="toc-subtitle">Who I am</span>
+                                </span>
+                            </a>
                         </li>
-                        <li class="cert-item">
-                            <h3 class="cert-name">Python Foundation</h3>
-                            <span class="cert-issuer">Ethotech Academy</span>
+                        <li class="toc-item">
+                            <a href="#experience" class="toc-link">
+                                <span class="toc-number">02</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Experience</span>
+                                    <span class="toc-subtitle">Internships at WizzyBox and Corizo</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="toc-item">
+                            <a href="#projects" class="toc-link">
+                                <span class="toc-number">03</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Projects</span>
+                                    <span class="toc-subtitle">Three live apps and the code behind them</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="toc-item">
+                            <a href="#achievements" class="toc-link">
+                                <span class="toc-number">04</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Research</span>
+                                    <span class="toc-subtitle">Conference paper and certifications</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="toc-item">
+                            <a href="#education" class="toc-link">
+                                <span class="toc-number">05</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Skills &amp; Education</span>
+                                    <span class="toc-subtitle">Tools I use and where I studied</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="toc-item">
+                            <a href="#contact" class="toc-link">
+                                <span class="toc-number">06</span>
+                                <span class="toc-label-container">
+                                    <span class="toc-title">Contact</span>
+                                    <span class="toc-subtitle">Email, LinkedIn and GitHub</span>
+                                </span>
+                            </a>
                         </li>
                     </ul>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Slide 7: Education & Skills -->
-    <section class="section education" id="education">
-        <div class="section-content">
-            <span class="section-kicker">Section 05 — Tools I Use</span>
-            <h2 class="section-title">05 / <span class="serif-italic">TECH STACK</span></h2>
-            <div class="edu-skills-grid edu-skills-grid-single">
-                <!-- Skills Categorized -->
-                <div class="skills-category-group">
-                    <!-- Programming -->
-                    <div class="skills-category">
-                        <h3>PROGRAMMING LANGUAGES</h3>
-                        <div class="skills-container">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">MySQL</span>
-                        </div>
+        <!-- 01 Profile -->
+        <section class="section profile" id="profile">
+            <div class="section-content">
+                <h2 class="section-title">01 / <span class="serif-italic">PROFILE</span></h2>
+                <div class="profile-grid">
+                    <div class="profile-photo-container">
+                        <img src="assets/profile.webp" alt="Black and white portrait of Arun M P in sunglasses and a checked shirt, over his initials in blue" width="900" height="900" loading="lazy" decoding="async">
                     </div>
-                    <!-- Libraries -->
-                    <div class="skills-category">
-                        <h3>LIBRARIES & TOOLS</h3>
-                        <div class="skills-container">
-                            <span class="skill-tag">NumPy</span>
-                            <span class="skill-tag">Pandas</span>
-                            <span class="skill-tag">Matplotlib</span>
-                            <span class="skill-tag">Seaborn</span>
-                            <span class="skill-tag">Scikit-Learn</span>
-                            <span class="skill-tag">TensorFlow</span>
-                            <span class="skill-tag">Keras</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
-                            <span class="skill-tag">Flask</span>
-                        </div>
-                    </div>
-                    <!-- Languages -->
-                    <div class="skills-category">
-                        <h3>LANGUAGES</h3>
-                        <div class="skills-container">
-                            <span class="skill-tag">English</span>
-                            <span class="skill-tag">Malayalam</span>
-                            <span class="skill-tag">Hindi</span>
-                        </div>
+                    <div class="profile-right">
+                        <p class="profile-lead" data-chunk="Profile" data-terms="who about summary background yourself introduce">
+                            I'm Arun, an AI/ML graduate with a solid grounding in Python, NumPy, Pandas, Matplotlib and SQL, and practical experience in data analysis and predictive modeling.
+                        </p>
+                        <p class="profile-desc">
+                            I like taking raw data all the way to something people can use. My projects start with cleaning and feature work, and end as a deployed app with an API behind it: a document Q&amp;A system, an image classifier and a property price estimator.
+                        </p>
+                        <dl class="profile-stats">
+                            <div class="stat"><dt>Live apps</dt><dd data-count="3">3</dd></div>
+                            <div class="stat"><dt>Internships</dt><dd data-count="2">2</dd></div>
+                            <div class="stat"><dt>Publication</dt><dd data-count="1">1</dd></div>
+                            <div class="stat"><dt>B.Tech CGPA</dt><dd data-count="8.46">8.46</dd></div>
+                        </dl>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Slide 8: Contact Section -->
-    <section class="section contact" id="contact">
-        <!-- SVG Background Metallic "06" -->
-        <div class="contact-bg-number-container">
-            <svg class="contact-bg-number-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                <text x="50" y="52" dominant-baseline="middle" text-anchor="middle" class="contact-bg-text">06</text>
-            </svg>
-        </div>
-
-        <div class="section-content contact-content-wrapper">
-            <div class="contact-header-wrapper">
-                <span class="section-kicker">Section 06 — Let's Connect</span>
-                <h2 class="section-title contact-title">CONTACT</h2>
+        <!-- 02 Experience -->
+        <section class="section experience" id="experience">
+            <div class="section-content">
+                <h2 class="section-title">02 / <span class="serif-italic">EXPERIENCE</span></h2>
+                <div class="experience-container">
+                    <article class="experience-card" data-chunk="Experience, WizzyBox" data-terms="work job intern internship company statistics">
+                        <header class="experience-card-header">
+                            <h3 class="exp-role">AI/ML Intern</h3>
+                            <div class="exp-company">WizzyBox Pvt. Ltd</div>
+                            <div class="exp-meta"><span>Bangalore, India</span><span>Jan '26 – Apr '26</span></div>
+                        </header>
+                        <ul class="exp-list" data-snippet>
+                            <li>Used statistical methods, including z-scores, MAD and log-normal distributions, to analyze and interpret complex datasets.</li>
+                            <li>Applied logarithms and cosine similarity to data analysis.</li>
+                            <li>Engineered preprocessing pipelines and implemented supervised learning algorithms to improve baseline model performance.</li>
+                        </ul>
+                    </article>
+                    <article class="experience-card" data-chunk="Experience, Corizo" data-terms="work job intern internship company remote finance">
+                        <header class="experience-card-header">
+                            <h3 class="exp-role">Machine Learning Intern</h3>
+                            <div class="exp-company">Corizo</div>
+                            <div class="exp-meta"><span>Bangalore, India (Remote)</span><span>May '25 – Aug '25</span></div>
+                        </header>
+                        <ul class="exp-list" data-snippet>
+                            <li>Developed a stock price forecasting model in Python with Scikit-Learn and Pandas.</li>
+                            <li>Compared multiple regression algorithms to optimize predictive accuracy across diverse datasets.</li>
+                        </ul>
+                    </article>
+                </div>
             </div>
+        </section>
 
-            <div class="contact-split-grid contact-split-grid-single">
-                <!-- Details & Socials -->
-                <div class="contact-left-info">
-                    <p class="contact-form-desc">
-                        Have a project in mind, a role to fill, or just want to talk shop about AI, data science, or engineering? Click below to email me directly — I'll get back to you as soon as I can.
-                    </p>
+        <!-- 03 Projects -->
+        <section class="section projects" id="projects">
+            <div class="section-content">
+                <h2 class="section-title">03 / <span class="serif-italic">PROJECTS</span></h2>
+                <div class="projects-grid">
+                    <article class="project-card project-lead" data-chunk="Project, KnowlyAI" data-terms="built build system chatbot llm generative genai pdf question answering vector database embeddings">
+                        <a class="project-shot" href="https://knowlly.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="assets/project-knowlyai.webp" alt="" width="1200" height="980" loading="lazy" decoding="async">
+                        </a>
+                        <div class="project-body">
+                            <span class="project-date">Nov '26</span>
+                            <h3>KnowlyAI</h3>
+                            <p class="project-kind">Document retrieval and question answering (RAG)</p>
+                            <p class="project-desc" data-snippet>Upload PDFs, ask a question, and get an answer that cites the page it came from. A RAG pipeline retrieves the most relevant passages, and Gemini answers from those passages alone.</p>
+                            <ol class="pipeline" aria-label="How it works">
+                                <li><strong>Split</strong> PyPDF and LangChain, 500-character chunks with 50 overlap</li>
+                                <li><strong>Search</strong> Gemini embeddings in ChromaDB, top 4 passages</li>
+                                <li><strong>Answer</strong> Gemini with page citations, streamed over SSE by FastAPI</li>
+                            </ol>
+                            <div class="project-links">
+                                <a href="https://knowlly.netlify.app/" class="btn btn-blue" target="_blank" rel="noopener noreferrer" aria-label="KnowlyAI live demo">Live demo</a>
+                                <a href="https://github.com/Aruunprakash/KnowllyAI" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="KnowlyAI code on GitHub">Code</a>
+                            </div>
+                        </div>
+                    </article>
 
-                    <div class="contact-badge-status">
-                        <span class="badge-dot"></span>
-                        <span class="badge-text">Available for opportunities & collaboration</span>
+                    <article class="project-card" data-chunk="Project, SportVision AI" data-terms="built build system computer vision face photo opencv svm">
+                        <a class="project-shot" href="https://sportsvision-ai.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="assets/project-sportvision.webp" alt="" width="1100" height="568" loading="lazy" decoding="async">
+                        </a>
+                        <div class="project-body">
+                            <span class="project-date">Jun '26</span>
+                            <h3>SportVision AI</h3>
+                            <p class="project-kind">Sports person image classifier</p>
+                            <p class="project-desc" data-snippet>Recognizes five athletes from a photo. It finds the face with OpenCV, combines raw pixels with 2D wavelet features, and classifies them with an SVM that reports a confidence for every class.</p>
+                            <p class="project-stack">Python, OpenCV, Scikit-Learn, Flask</p>
+                            <div class="project-links">
+                                <a href="https://sportsvision-ai.netlify.app/" class="btn btn-blue" target="_blank" rel="noopener noreferrer" aria-label="SportVision AI live demo">Live demo</a>
+                                <a href="https://github.com/Aruunprakash/SportVision-Sports-person-image-classifier" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="SportVision AI code on GitHub">Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-chunk="Project, AuraPredict" data-terms="built build system house housing property regression accuracy">
+                        <a class="project-shot" href="https://aurapredict.netlify.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="assets/project-aurapredict.webp" alt="" width="1100" height="568" loading="lazy" decoding="async">
+                        </a>
+                        <div class="project-body">
+                            <span class="project-date">Jun '26</span>
+                            <h3>AuraPredict</h3>
+                            <p class="project-kind">Real estate price prediction</p>
+                            <p class="project-desc" data-snippet>Estimates property prices in 241 Bangalore localities from 13,000+ records. GridSearchCV compared the candidate models and picked linear regression, at about 85% R².</p>
+                            <p class="project-stack">Python, Scikit-Learn, Pandas, Flask</p>
+                            <div class="project-links">
+                                <a href="https://aurapredict.netlify.app/" class="btn btn-blue" target="_blank" rel="noopener noreferrer" aria-label="AuraPredict live demo">Live demo</a>
+                                <a href="https://github.com/Aruunprakash/AuraPredict-Real-Estate-Price-Prediction-Platform" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="AuraPredict code on GitHub">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="more-title">More on GitHub</h3>
+                <ul class="more-list">
+                    <li>
+                        <a href="https://github.com/Aruunprakash/AI-Powered-Learning" target="_blank" rel="noopener noreferrer">
+                            <span class="more-name">Cognitive Learning</span>
+                            <span class="more-desc">Adaptive learning framework that personalizes content from performance and behavior</span>
+                            <span class="more-date">Jan – Mar '26</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Aruunprakash/The-Global-Green-Energy-Transition-Tracker" target="_blank" rel="noopener noreferrer">
+                            <span class="more-name">Energy Tracker</span>
+                            <span class="more-desc">Renewable energy shares across world regions, with NumPy, Pandas and Matplotlib</span>
+                            <span class="more-date">May '26</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/Aruunprakash/personal_finance_tracker" target="_blank" rel="noopener noreferrer">
+                            <span class="more-name">Finance Tracker</span>
+                            <span class="more-desc">Command-line app for accounts and transactions, with validated input</span>
+                            <span class="more-date">Apr '26</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 04 Research and certifications -->
+        <section class="section achievements" id="achievements">
+            <div class="section-content">
+                <h2 class="section-title">04 / <span class="serif-italic">RESEARCH</span></h2>
+                <div class="achievements-grid">
+                    <article class="publication-box" data-chunk="Publication" data-terms="paper research published publish conference wrote">
+                        <p class="group-label">Conference publication, Apr '26</p>
+                        <h3 class="pub-title">AI-Powered Cognitive Adaptive Learning System</h3>
+                        <p class="pub-conference">International Conference on Emerging Synergy Science and Technology 2026</p>
+                        <p class="pub-desc" data-snippet>The paper addresses the limits of traditional learning with an AI-driven adaptive system. It uses focus analysis to personalize learning from each student's performance and attention.</p>
+                    </article>
+                    <div>
+                        <p class="group-label">Certifications</p>
+                        <ul class="certifications-list">
+                            <li class="cert-item" data-chunk="Certification" data-terms="certificate certified course">
+                                <h3 class="cert-name">Deep Learning with TensorFlow</h3>
+                                <span class="cert-issuer">IBM Developer Skills Network</span>
+                            </li>
+                            <li class="cert-item" data-chunk="Certification" data-terms="certificate certified course amazon">
+                                <h3 class="cert-name">AWS Academy Cloud Foundation</h3>
+                                <span class="cert-issuer">AWS Academy</span>
+                            </li>
+                            <li class="cert-item" data-chunk="Certification" data-terms="certificate certified course">
+                                <h3 class="cert-name">Python Foundation</h3>
+                                <span class="cert-issuer">Ethotech Academy</span>
+                            </li>
+                            <li class="cert-item" data-chunk="Certification" data-terms="certificate certified course">
+                                <h3 class="cert-name">Data Science and Machine Learning</h3>
+                                <span class="cert-issuer">YBI Foundation</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 Skills and education -->
+        <section class="section education" id="education">
+            <div class="section-content">
+                <h2 class="section-title">05 / <span class="serif-italic">SKILLS &amp; EDUCATION</span></h2>
+                <div class="edu-skills-grid">
+                    <div class="skills-category-group">
+                        <div class="skills-category" data-chunk="Skills, programming" data-terms="coding language database">
+                            <h3>Programming</h3>
+                            <ul class="skills-container" data-snippet><li>Python</li><li>SQL</li></ul>
+                        </div>
+                        <div class="skills-category" data-chunk="Skills, ML and data science" data-terms="statistics exploratory analysis ai">
+                            <h3>ML &amp; data science</h3>
+                            <ul class="skills-container" data-snippet><li>Statistical modeling</li><li>EDA</li><li>Feature engineering</li><li>Hyperparameter tuning</li><li>Deep learning</li><li>Generative AI (RAG, LLMs)</li></ul>
+                        </div>
+                        <div class="skills-category" data-chunk="Skills, libraries" data-terms="framework package tools visualization">
+                            <h3>Libraries</h3>
+                            <ul class="skills-container" data-snippet><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>Scikit-Learn</li><li>TensorFlow</li><li>Keras</li><li>LangChain</li></ul>
+                        </div>
+                        <div class="skills-category" data-chunk="Skills, databases" data-terms="database sql nosql vector storage">
+                            <h3>Databases</h3>
+                            <ul class="skills-container" data-snippet><li>MySQL</li><li>MongoDB</li><li>ChromaDB</li></ul>
+                        </div>
+                        <div class="skills-category" data-chunk="Skills, cloud and web" data-terms="amazon backend deploy deployment api tools framework">
+                            <h3>Cloud, web &amp; dev tools</h3>
+                            <ul class="skills-container" data-snippet><li>AWS Cloud</li><li>Flask</li><li>FastAPI</li><li>Gemini API</li><li>Git</li><li>GitHub</li></ul>
+                        </div>
+                        <div class="skills-category" data-chunk="Languages" data-terms="speak spoken human fluent">
+                            <h3>Spoken languages</h3>
+                            <ul class="skills-container" data-snippet><li>English</li><li>Malayalam</li><li>Hindi</li></ul>
+                        </div>
                     </div>
 
-                    <!-- Live local clock for Calicut (IST) -->
-                    <div class="contact-clock">
-                        <span class="clock-label">Local time · Calicut, IN</span>
-                        <span class="clock-time" id="calicut-clock">--:--:-- --</span>
-                    </div>
+                    <ol class="edu-timeline">
+                        <li class="edu-item" data-chunk="Education, B.Tech" data-terms="study studied college degree university graduate graduated gpa engineering">
+                            <span class="edu-date">Apr '26</span>
+                            <h3 class="edu-degree">B.Tech in Artificial Intelligence and Machine Learning</h3>
+                            <p class="edu-school">Srinivas University Institute of Engineering and Technology</p>
+                            <p class="edu-grade">8.46 CGPA</p>
+                        </li>
+                        <li class="edu-item" data-chunk="Education, higher secondary" data-terms="school 12th">
+                            <span class="edu-date">Jun '22</span>
+                            <h3 class="edu-degree">Higher Secondary Certificate</h3>
+                            <p class="edu-school">Jawahar Navodaya Vidyalaya</p>
+                            <p class="edu-grade">81.2%</p>
+                        </li>
+                        <li class="edu-item" data-chunk="Education, secondary" data-terms="school 10th">
+                            <span class="edu-date">May '20</span>
+                            <h3 class="edu-degree">Secondary Education</h3>
+                            <p class="edu-school">Jawahar Navodaya Vidyalaya</p>
+                            <p class="edu-grade">89.8%</p>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
 
-                    <!-- Primary CTA: opens the visitor's mail client directly -->
+        <!-- 06 Contact -->
+        <section class="section contact" id="contact">
+            <div class="section-content">
+                <h2 class="section-title">06 / <span class="serif-italic">CONTACT</span></h2>
+                <div class="contact-info" data-chunk="Contact" data-terms="email hire hiring reach available availability linkedin github resume cv download pdf location based live">
+                    <p class="contact-desc" data-snippet>I'm looking for AI/ML and data science roles, and I'm happy to talk about projects too. I'm based in Kozhikode, Kerala. Email is the quickest way to reach me.</p>
                     <a href="mailto:aruunmp@gmail.com?subject=Let's%20connect" class="contact-email-cta">
-                        <svg class="email-dashed-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                        <span>aruunmp@gmail.com</span>
-                        <span class="contact-email-cta-arrow">↗</span>
+                        <span id="email-label" aria-live="polite">aruunmp@gmail.com</span>
                     </a>
-
-                    <div class="contact-social-squares">
-                        <a href="https://linkedin.com/in/aruunprakash" class="social-square-btn" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn profile">
-                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-                                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
-                            </svg>
-                        </a>
-                        <a href="https://github.com/Aruunprakash" class="social-square-btn" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub profile">
-                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-                                <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.09 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.02 2.9-.02 3.29 0 .32.22.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/>
-                            </svg>
-                        </a>
+                    <div class="contact-links">
+                        <a href="assets/Arun-M-P-Resume.pdf" class="btn btn-solid" download>Download resume</a>
+                        <a href="https://www.linkedin.com/in/aruunprakash" class="btn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://github.com/Aruunprakash" class="btn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                    <div class="contact-clock">
+                        <span class="clock-label">My local time in Kozhikode</span>
+                        <span class="clock-time" id="local-clock">IST (UTC+5:30)</span>
                     </div>
                 </div>
+                <footer class="site-footer">
+                    <p>&copy; 2026 Arun M P</p>
+                    <a href="#cover">Back to top</a>
+                </footer>
             </div>
+        </section>
+    </main>
 
-            <!-- Float Scroll to Top Bottom Right -->
-            <button class="scroll-top-circular-btn" id="scroll-to-top-button" title="Go to top" aria-label="Go to top">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                    <polyline points="18 15 12 9 6 15"/>
-                </svg>
-            </button>
-
-            <p class="footer-bottom-copy">&copy; 2026 Arun M P. All rights reserved.</p>
-        </div>
-    </section>
-
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
